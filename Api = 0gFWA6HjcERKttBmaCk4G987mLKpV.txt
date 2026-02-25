@@ -1,0 +1,11 @@
+ 
+Order Placed Successfully!
+Order ID: 987654321
+Status: NEW
+Executed Qty: 0.000   
+ 
+
+Order Placed Successfully!
+Order ID: 987654321
+Status: NEW
+Executed Qty: 0.000   
